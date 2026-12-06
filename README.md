@@ -1,5 +1,11 @@
 # Wireless Battery Pro
 
+**[English](README.md) · [Русский](README.ru.md) · [中文](README.zh-CN.md)**
+
+> - **EN:** Lightweight native C++/Win32 taskbar & flyout battery monitor for wireless mice, keyboards, headsets, controllers, earbuds, and linked phones — zero background services or telemetry.
+> - **RU:** Лёгкий нативный C++/Win32 монитор заряда беспроводных мышей, клавиатур, гарнитур, геймпадов и наушников на панели задач Windows и во всплывающей панели — без фоновых служб и телеметрии.
+> - **ZH:** 轻量级原生 C++/Win32 Windows 任务栏与弹出面板无线外设电量监控工具，支持无线鼠标、键盘、耳机、手柄和手机，无需后台服务，无任何遥测。
+
 Battery levels of your wireless mouse, headset, keyboard, controller, earbuds, and linked phone — right on the Windows taskbar, with a modern Windows 11 flyout, live drain/charge analytics, and zero background services or telemetry.
 
 ![Wireless Battery Pro on the taskbar](docs/screenshot.png)
