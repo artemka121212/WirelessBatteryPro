@@ -1,0 +1,14 @@
+build/
+data/
+backups/
+dist/
+third_party/
+wireless-battery
+*.exe
+*.o
+*.obj
+*.res
+*.pdb
+*.log
+.claude/
+CLAUDE.md

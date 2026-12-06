@@ -1,0 +1,10 @@
+# Every change needs the maintainer's review (enforced when "Require review from Code Owners" is on).
+* @artemka121212
+
+# Extra care: these files control how the app is built, checked and released.
+/.github/   @artemka121212
+/installer/ @artemka121212
+/scripts/   @artemka121212
+/build.bat  @artemka121212
+/build-msvc.bat @artemka121212
+/Makefile   @artemka121212
