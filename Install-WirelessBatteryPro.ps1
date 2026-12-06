@@ -98,7 +98,7 @@ public class WbDesktopLauncher {
         si.lpDesktop = "WinSta0\\Default";
         PROCESS_INFORMATION pi;
         if (!CreateProcessW(exePath, "\"" + exePath + "\"", IntPtr.Zero, IntPtr.Zero, false, 0x10, IntPtr.Zero, workDir, ref si, out pi)) {
-            throw new Exception("CreateProcessW failed: " + Marshal.LastWin32Error());
+            throw new Exception("CreateProcessW failed: " + Marshal.GetLastWin32Error());
         }
         int pid = pi.dwProcessId;
         CloseHandle(pi.hThread);
