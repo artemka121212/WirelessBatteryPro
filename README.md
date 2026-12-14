@@ -1,5 +1,8 @@
 # Wireless Battery Pro
 
+> [!IMPORTANT]
+> **New version available:** **[PiggyBar](https://github.com/artemka121212/PiggyBar)** is now the new version and successor of this project (featuring integrated wireless peripheral battery monitoring alongside live CPU/GPU telemetry, taskbar controls, and more).
+
 **[English](README.md) · [Русский](README.ru.md) · [中文](README.zh-CN.md)**
 
 > - **EN:** Lightweight native C++/Win32 taskbar & flyout battery monitor for wireless mice, keyboards, headsets, controllers, earbuds, and linked phones — zero background services or telemetry.
